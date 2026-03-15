@@ -1,0 +1,11 @@
+{
+  "/login/page": "app/login/page.js",
+  "/client/messages/page": "app/client/messages/page.js",
+  "/client/settings/page": "app/client/settings/page.js",
+  "/client/page": "app/client/page.js",
+  "/client/feedback/page": "app/client/feedback/page.js",
+  "/client/cottage/page": "app/client/cottage/page.js",
+  "/client/history/page": "app/client/history/page.js",
+  "/client/reservations/page": "app/client/reservations/page.js",
+  "/client/payments/page": "app/client/payments/page.js"
+}
