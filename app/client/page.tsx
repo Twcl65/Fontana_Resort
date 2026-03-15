@@ -26,9 +26,9 @@ const activeReservationDetails: {
   time: string;
   status: ReservationStatus;
 }[] = [
-  { id: "RSV-001", cottageName: "Cottage A – Pool View", date: "Mar 20–22, 2026", time: "2:00 PM – 11:00 AM", status: "Confirmed" },
-  { id: "RSV-002", cottageName: "Cottage B – Garden", date: "Apr 5–7, 2026", time: "3:00 PM – 10:00 AM", status: "Pending" },
-  { id: "RSV-005", cottageName: "Cottage B – Garden", date: "Jan 15–17, 2026", time: "1:00 PM – 11:00 AM", status: "Cancelled" },
+  { id: "RSV-001", cottageName: "Cottage A – Pool View", date: "Mar 20, 2026", time: "2:00 PM – 11:00 AM", status: "Confirmed" },
+  { id: "RSV-002", cottageName: "Cottage B – Garden", date: "Apr 7, 2026", time: "3:00 PM – 10:00 AM", status: "Pending" },
+  { id: "RSV-005", cottageName: "Cottage B – Garden", date: "Jan 15, 2026", time: "1:00 PM – 11:00 AM", status: "Cancelled" },
 ];
 
 const ROWS_PER_PAGE = 5;
@@ -121,7 +121,7 @@ export default function StudentDashboardPage() {
       {/* Summary cards */}
       <section className="grid gap-4 sm:grid-cols-3">
         <div className="border border-gray-200 bg-white shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 border-b-0 px-4 py-3 pb-2 bg-green-500 text-white">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 border-b-0 px-4 py-3 pb-2 bg-white text-foreground">
             <CardTitle className="text-sm font-medium">
               Active Reservation
             </CardTitle>
@@ -135,7 +135,7 @@ export default function StudentDashboardPage() {
           </CardContent>
         </div>
         <div className="border border-gray-200 bg-white shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 border-b-0 px-4 py-3 pb-2 bg-purple-500 text-white">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 border-b-0 px-4 py-3 pb-2 bg-white text-foreground">
             <CardTitle className="text-sm font-medium">
               Total Booking
             </CardTitle>
@@ -149,7 +149,7 @@ export default function StudentDashboardPage() {
           </CardContent>
         </div>
         <div className="border border-gray-200 bg-white shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 border-b-0 px-4 py-3 pb-2 bg-orange-500 text-white">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 border-b-0 px-4 py-3 pb-2 bg-white text-foreground">
             <CardTitle className="text-sm font-medium">
               Pending Payments
             </CardTitle>
