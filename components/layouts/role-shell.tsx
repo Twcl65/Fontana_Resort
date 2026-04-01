@@ -22,7 +22,9 @@ import {
   Bell,
   Menu,
   MoreVertical,
-  User as UserIcon
+  User as UserIcon,
+  Calendar,
+  Star
 } from "lucide-react";
 import { cn } from "@/components/ui/utils";
 
@@ -332,6 +334,9 @@ export const RoleIcons = {
   documents: FileBadge,
   bell: Bell,
   messages: Users,
-  feedback: FileText
+  feedback: FileText,
+  cottage: Building2,
+  calendar: Calendar,
+  reviews: Star
 };
 

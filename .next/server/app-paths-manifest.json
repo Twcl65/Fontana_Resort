@@ -1,10 +1,7 @@
 {
-  "/client/cottage/page": "app/client/cottage/page.js",
-  "/client/page": "app/client/page.js",
-  "/client/history/page": "app/client/history/page.js",
-  "/client/feedback/page": "app/client/feedback/page.js",
-  "/client/payments/page": "app/client/payments/page.js",
-  "/client/messages/page": "app/client/messages/page.js",
-  "/client/reservations/page": "app/client/reservations/page.js",
-  "/client/settings/page": "app/client/settings/page.js"
+  "/admin/reviews/page": "app/admin/reviews/page.js",
+  "/admin/messages/page": "app/admin/messages/page.js",
+  "/admin/users/page": "app/admin/users/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/cottages/page": "app/admin/cottages/page.js"
 }
